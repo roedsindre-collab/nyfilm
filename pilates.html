@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pilates Of The Carrybean – SOR Filmmakers</title>
+
+<link rel="stylesheet" href="../style.css">
+<script defer src="../script.js"></script>
+
+<style>
+body {
+    background: #0a0a0a;
+    margin: 0;
+    min-height: 100vh;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* HODESKALLE-BILDE */
+.pirate-layer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("bilder/piratbilde.jpg.png"); /* korrekt filnavn */
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.pirate-box {
+    background: rgba(0,0,0,0.75);
+    border: 2px solid #c9a227;
+    box-shadow: 0 0 30px rgba(201,162,39,0.4);
+    border-radius: 14px;
+    padding: 30px;
+}
+
+h2 { color: #ffd966; }
+
+ul { margin-left: 20px; }
+
+.btn-primary {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: 2px solid #ffd966;
+    border-radius: 8px;
+    color: #ffd966;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #ffd966;
+    color: black;
+}
+
+@media (max-width: 768px) {
+    .pirate-layer { background-size: 90%; }
+}
+@media (min-width: 1700px) {
+    .pirate-layer { background-size: contain; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="pirate-layer"></div>
+
+<header>
+<nav>
+<ul>
+<li><a href="../index.html">Hjem</a></li>
+<li><a href="../pagaende.html">Pågående</a></li>
+<li><a href="../kommende.html">Kommende</a></li>
+<li><a href="../kommunikasjon.html">Kontakt / Ønske</a></li>
+</ul>
+</nav>
+</header>
+
+<div class="content">
+
+<section class="pirate-box">
+
+<h2>Pilates Of The Carrybean</h2>
+
+<p>
+En episk parodi der Kaptein Jack Sparrowkopi  
+mister busskortet sitt og må seile fra Karmøy  
+til Kingston for å finne det igjen før kontrollørene tar ham.
+</p>
+
+<h3>Status</h3>
+<ul>
+<li>Manus: 90%</li>
+<li>Innspilling: Pågår</li>
+<li>Premiere: Når læreren snur ryggen</li>
+</ul>
+
+<h3>Medvirkende</h3>
+<ul>
+<li>Jack Sparrowkopi</li>
+<li>Budget Barbossa</li>
+<li>Resepsjonist Kraken</li>
+</ul>
+
+<a class="btn-primary" href="../onske.html">
+Foreslå idé til filmen
+</a>
+
+</section>
+
+</div>
+
+<footer>
+<p>© SOR Filmmakers – Pilates Of The Carrybean</p>
+</footer>
+
+</body>
+</html>
